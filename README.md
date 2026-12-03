@@ -1,6 +1,6 @@
 # Xplore-LAB Skills
 
-QClaw / OpenClaw 助手自定义技能仓库，共 30 个 skill，按功能分类文件夹组织，分为「自建」与「第三方收录」两类。
+QClaw / OpenClaw 助手自定义技能仓库，共 31 个 skill，按功能分类文件夹组织，分为「自建」与「第三方收录」两类。
 
 ## 目录结构
 
@@ -8,7 +8,7 @@ QClaw / OpenClaw 助手自定义技能仓库，共 30 个 skill，按功能分�
 ├── 模式与人设/        modes、interview-agent、research-lab、persona-switch
 ├── 知识管理/          2nd-brain、knowledge-archive、dao-fa-shu-model
 ├── 科研与写作/        paper-experience、chuangye
-├── 信息采集/          wechat-article-reader
+├── 信息采集/          wechat-article-reader、find-image-source
 ├── 图表可视化/        beautify-flowchart
 ├── 研发与运维/        github-helper、llm-tracker-maintainer、wecomcli-setup、qclaw-cron-skill
 ├── 云服务/            weiyun
@@ -19,7 +19,7 @@ QClaw / OpenClaw 助手自定义技能仓库，共 30 个 skill，按功能分�
 
 > 说明：分类文件夹仅用于源码组织。安装到宿主时，把对应 skill 目录平铺复制到宿主的 skills 目录（如 ~/.claude/skills/），skill 正文中的 `skills/<name>/` 引用均指安装后的平铺路径。
 
-## 自建技能（19 个）
+## 自建技能（20 个）
 
 ### 模式与人设/
 
@@ -50,6 +50,7 @@ QClaw / OpenClaw 助手自定义技能仓库，共 30 个 skill，按功能分�
 | Skill | 用途 | 触发 |
 |---|---|---|
 | wechat-article-reader | 读取微信公众号文章。需 xray 代理（SOCKS5 7890） | mp.weixin.qq.com 链接 |
+| [find-image-source](信息采集/find-image-source/) | 图片素材溯源，支持视觉匹配和理解后搜索 | 「以图搜图」「找同款图标」 |
 
 ### 图表可视化/
 
@@ -104,7 +105,7 @@ QClaw / OpenClaw 助手自定义技能仓库，共 30 个 skill，按功能分�
 |---|---|
 | 任意环境（纯提示词 / 无外部依赖） | modes、interview-agent、persona-switch、dao-fa-shu-model、experience-to-skill、feature-testing、chuangye、beautify-flowchart |
 | 需 node | research-lab、wecomcli-setup、fbs_bookwriter、wendao、xbrowser |
-| 需 python3 | searxng-bangs、processon、weiyun、knowledge-archive、llm-tracker-maintainer |
+| 需 python3 | searxng-bangs、processon、weiyun、knowledge-archive、llm-tracker-maintainer。find-image-source 的可选比对脚本使用 Python 3 和 Pillow |
 | 需 Linux 服务器 + xray 代理 | knowledge-archive、wechat-article-reader |
 | 需 API Key / Token | kdocs、weiyun、tencent-news、wendao、youdaonote、processon、llm-tracker-maintainer（GITHUB_PAT） |
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "图片素材溯源"
+  short_description: "直接按图找同款，或识别图标特征后搜索并核对原始素材"
+  default_prompt: "用 $find-image-source 的视觉匹配模式找这张图中的同款素材，并给出来源链接。"
